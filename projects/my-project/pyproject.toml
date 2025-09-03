@@ -12,10 +12,23 @@ algokit-utils = "^4.0.0"
 python-dotenv = "^1.0.0"
 algorand-python = "^2.0.0"
 algorand-python-testing = "~0"
+fastapi = "^0.111.0"
+uvicorn = {version = "^0.30.0", extras=["standard"]}
+jinja2 = "^3.1.6"
+py-algorand-sdk = "^2.6.0"
+requests = "^2.32.0"
+asyncio = "^3.4.3"
+pydantic = "^2.7.0"
 
 [tool.poetry.group.dev.dependencies]
 algokit-client-generator = "^2.1.0"
 puyapy = "*"
+
+[tool.poetry.scripts]
+fact-checker-api = "api.main:start_server"
+deploy-contract = "smart_contracts:deploy"
+blockchain-integration = "blockchain_integration:main"
+query-blockchain = "query_blockchain_data:main"
 
 [build-system]
 requires = ["poetry-core"]

@@ -1,0 +1,2017 @@
+{
+  "version": 3,
+  "sources": [
+    "../../fact_checker/contract.py"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAOQ;AAAqC;AAArC;AACA;AAA0C;AAA1C;AAJR;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;AAAA;;AA2DK;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;AAAA;;AAPA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAPA;;AAAA;AAAA;AAAA;;AAAA;AA7CL;;;AAAA;;;AA6CK;;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AALA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AALA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AALA;;AAAA;AAAA;AAAA;;AAAA;AA9BL;;;AAAA;;;AA8BK;;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAlBA;;AAAA;AAAA;AAAA;;AAAA;AAZL;;;AAAA;;;AAYK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AANA;;AAAA;AAAA;AAAA;;AAAA;AANL;;;AAAA;;;AAMK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AANL;;AAAA;;;;;;;;;AAMA;;;AAGQ;AAAA;AAAA;AAAA;AAAgC;AAAhC;AAAA;AAAA;;AAAA;AACA;AAER;;;;;AAIuB;AAGX;AACE;;AAAI;;AAAJ;AAAd;;;AACY;;AAAA;;AAAe;AACI;;AAAhB;;;;;AAAf;;;AACgB;;AAAgB;AAAhB;;;;;;;AACJ;;AAAK;AAAL;AAAA;;;;;AAGJ;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AACA;;AAAA;AAER;;;AAGe;;AAAA;AAAP;AAKO;AAAA;AAAA;AAAA;AAAP;AAKO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAGQ;;AAAgB;;;AAAhB;AACA;;AAAe;;;AAAf;AACO;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAP;AAKA;AAA+B;AAA/B;AACA;AAAoC;AAApC;AACO;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAP",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.__algopy_entrypoint_with_init",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 1 0"
+    },
+    "5": {
+      "op": "bytecblock 0x151f7c75 \"total_submissions\" \"total_claims_extracted\""
+    },
+    "53": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "55": {
+      "op": "bnz main_after_if_else@2",
+      "stack_out": []
+    },
+    "58": {
+      "op": "bytec_1 // \"total_submissions\"",
+      "defined_out": [
+        "\"total_submissions\""
+      ],
+      "stack_out": [
+        "\"total_submissions\""
+      ]
+    },
+    "59": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "\"total_submissions\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"total_submissions\"",
+        "0"
+      ]
+    },
+    "60": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "61": {
+      "op": "bytec_2 // \"total_claims_extracted\"",
+      "defined_out": [
+        "\"total_claims_extracted\""
+      ],
+      "stack_out": [
+        "\"total_claims_extracted\""
+      ]
+    },
+    "62": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "\"total_claims_extracted\"",
+        "0"
+      ]
+    },
+    "63": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "64": {
+      "block": "main_after_if_else@2",
+      "stack_in": [],
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#2"
+      ],
+      "stack_out": [
+        "tmp%0#2"
+      ]
+    },
+    "66": {
+      "op": "bz main_bare_routing@13",
+      "stack_out": []
+    },
+    "69": {
+      "op": "pushbytess 0x8acbd863 0x2ce9d214 0x08d66c32 0xfb17858f 0x4378620b 0xc7a3936c 0x2c311cce 0x2eeebbb9 // method \"submit_text_for_analysis(string)uint64\", method \"extract_claims_count(string)uint64\", method \"get_text_hash(string)byte[]\", method \"get_total_submissions()uint64\", method \"get_total_claims()uint64\", method \"process_step1_complete(string)string\", method \"reset_all_stats()string\", method \"get_contract_info()string\"",
+      "defined_out": [
+        "Method(extract_claims_count(string)uint64)",
+        "Method(get_contract_info()string)",
+        "Method(get_text_hash(string)byte[])",
+        "Method(get_total_claims()uint64)",
+        "Method(get_total_submissions()uint64)",
+        "Method(process_step1_complete(string)string)",
+        "Method(reset_all_stats()string)",
+        "Method(submit_text_for_analysis(string)uint64)"
+      ],
+      "stack_out": [
+        "Method(submit_text_for_analysis(string)uint64)",
+        "Method(extract_claims_count(string)uint64)",
+        "Method(get_text_hash(string)byte[])",
+        "Method(get_total_submissions()uint64)",
+        "Method(get_total_claims()uint64)",
+        "Method(process_step1_complete(string)string)",
+        "Method(reset_all_stats()string)",
+        "Method(get_contract_info()string)"
+      ]
+    },
+    "111": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(extract_claims_count(string)uint64)",
+        "Method(get_contract_info()string)",
+        "Method(get_text_hash(string)byte[])",
+        "Method(get_total_claims()uint64)",
+        "Method(get_total_submissions()uint64)",
+        "Method(process_step1_complete(string)string)",
+        "Method(reset_all_stats()string)",
+        "Method(submit_text_for_analysis(string)uint64)",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "Method(submit_text_for_analysis(string)uint64)",
+        "Method(extract_claims_count(string)uint64)",
+        "Method(get_text_hash(string)byte[])",
+        "Method(get_total_submissions()uint64)",
+        "Method(get_total_claims()uint64)",
+        "Method(process_step1_complete(string)string)",
+        "Method(reset_all_stats()string)",
+        "Method(get_contract_info()string)",
+        "tmp%2#0"
+      ]
+    },
+    "114": {
+      "op": "match main_submit_text_for_analysis_route@5 main_extract_claims_count_route@6 main_get_text_hash_route@7 main_get_total_submissions_route@8 main_get_total_claims_route@9 main_process_step1_complete_route@10 main_reset_all_stats_route@11 main_get_contract_info_route@12",
+      "stack_out": []
+    },
+    "132": {
+      "block": "main_after_if_else@15",
+      "stack_in": [],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "133": {
+      "op": "return",
+      "stack_out": []
+    },
+    "134": {
+      "block": "main_get_contract_info_route@12",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%46#0"
+      ],
+      "stack_out": [
+        "tmp%46#0"
+      ]
+    },
+    "136": {
+      "op": "!",
+      "defined_out": [
+        "tmp%47#0"
+      ],
+      "stack_out": [
+        "tmp%47#0"
+      ]
+    },
+    "137": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "138": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%48#0"
+      ],
+      "stack_out": [
+        "tmp%48#0"
+      ]
+    },
+    "140": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "141": {
+      "op": "pushbytes 0x151f7c75002b46616374436865636b65722076312e30202d205374657020313a20436c61696d2045787472616374696f6e",
+      "defined_out": [
+        "0x151f7c75002b46616374436865636b65722076312e30202d205374657020313a20436c61696d2045787472616374696f6e"
+      ],
+      "stack_out": [
+        "0x151f7c75002b46616374436865636b65722076312e30202d205374657020313a20436c61696d2045787472616374696f6e"
+      ]
+    },
+    "192": {
+      "op": "log",
+      "stack_out": []
+    },
+    "193": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "194": {
+      "op": "return",
+      "stack_out": []
+    },
+    "195": {
+      "block": "main_reset_all_stats_route@11",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%41#0"
+      ],
+      "stack_out": [
+        "tmp%41#0"
+      ]
+    },
+    "197": {
+      "op": "!",
+      "defined_out": [
+        "tmp%42#0"
+      ],
+      "stack_out": [
+        "tmp%42#0"
+      ]
+    },
+    "198": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "199": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%43#0"
+      ],
+      "stack_out": [
+        "tmp%43#0"
+      ]
+    },
+    "201": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "202": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.reset_all_stats",
+      "op": "callsub reset_all_stats",
+      "defined_out": [
+        "to_encode%6#0"
+      ],
+      "stack_out": [
+        "to_encode%6#0"
+      ]
+    },
+    "205": {
+      "op": "dup",
+      "defined_out": [
+        "to_encode%6#0",
+        "to_encode%6#0 (copy)"
+      ],
+      "stack_out": [
+        "to_encode%6#0",
+        "to_encode%6#0 (copy)"
+      ]
+    },
+    "206": {
+      "op": "len",
+      "defined_out": [
+        "length%2#0",
+        "to_encode%6#0"
+      ],
+      "stack_out": [
+        "to_encode%6#0",
+        "length%2#0"
+      ]
+    },
+    "207": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%2#0",
+        "to_encode%6#0"
+      ],
+      "stack_out": [
+        "to_encode%6#0",
+        "as_bytes%2#0"
+      ]
+    },
+    "208": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "length_uint16%2#0",
+        "to_encode%6#0"
+      ],
+      "stack_out": [
+        "to_encode%6#0",
+        "length_uint16%2#0"
+      ]
+    },
+    "211": {
+      "op": "swap",
+      "stack_out": [
+        "length_uint16%2#0",
+        "to_encode%6#0"
+      ]
+    },
+    "212": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%2#0"
+      ]
+    },
+    "213": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "encoded_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%2#0",
+        "0x151f7c75"
+      ]
+    },
+    "214": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "encoded_value%2#0"
+      ]
+    },
+    "215": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%45#0"
+      ],
+      "stack_out": [
+        "tmp%45#0"
+      ]
+    },
+    "216": {
+      "op": "log",
+      "stack_out": []
+    },
+    "217": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "218": {
+      "op": "return",
+      "stack_out": []
+    },
+    "219": {
+      "block": "main_process_step1_complete_route@10",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%34#0"
+      ],
+      "stack_out": [
+        "tmp%34#0"
+      ]
+    },
+    "221": {
+      "op": "!",
+      "defined_out": [
+        "tmp%35#0"
+      ],
+      "stack_out": [
+        "tmp%35#0"
+      ]
+    },
+    "222": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "223": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%36#0"
+      ],
+      "stack_out": [
+        "tmp%36#0"
+      ]
+    },
+    "225": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "226": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%38#0"
+      ],
+      "stack_out": [
+        "tmp%38#0"
+      ]
+    },
+    "229": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "tmp%39#0"
+      ],
+      "stack_out": [
+        "tmp%39#0"
+      ]
+    },
+    "232": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.process_step1_complete",
+      "op": "callsub process_step1_complete",
+      "defined_out": [
+        "to_encode%5#0"
+      ],
+      "stack_out": [
+        "to_encode%5#0"
+      ]
+    },
+    "235": {
+      "op": "dup",
+      "defined_out": [
+        "to_encode%5#0",
+        "to_encode%5#0 (copy)"
+      ],
+      "stack_out": [
+        "to_encode%5#0",
+        "to_encode%5#0 (copy)"
+      ]
+    },
+    "236": {
+      "op": "len",
+      "defined_out": [
+        "length%1#0",
+        "to_encode%5#0"
+      ],
+      "stack_out": [
+        "to_encode%5#0",
+        "length%1#0"
+      ]
+    },
+    "237": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%1#0",
+        "to_encode%5#0"
+      ],
+      "stack_out": [
+        "to_encode%5#0",
+        "as_bytes%1#0"
+      ]
+    },
+    "238": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "length_uint16%1#0",
+        "to_encode%5#0"
+      ],
+      "stack_out": [
+        "to_encode%5#0",
+        "length_uint16%1#0"
+      ]
+    },
+    "241": {
+      "op": "swap",
+      "stack_out": [
+        "length_uint16%1#0",
+        "to_encode%5#0"
+      ]
+    },
+    "242": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%1#0"
+      ]
+    },
+    "243": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "encoded_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%1#0",
+        "0x151f7c75"
+      ]
+    },
+    "244": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "encoded_value%1#0"
+      ]
+    },
+    "245": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%40#0"
+      ],
+      "stack_out": [
+        "tmp%40#0"
+      ]
+    },
+    "246": {
+      "op": "log",
+      "stack_out": []
+    },
+    "247": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "248": {
+      "op": "return",
+      "stack_out": []
+    },
+    "249": {
+      "block": "main_get_total_claims_route@9",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%29#0"
+      ],
+      "stack_out": [
+        "tmp%29#0"
+      ]
+    },
+    "251": {
+      "op": "!",
+      "defined_out": [
+        "tmp%30#0"
+      ],
+      "stack_out": [
+        "tmp%30#0"
+      ]
+    },
+    "252": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "253": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%31#0"
+      ],
+      "stack_out": [
+        "tmp%31#0"
+      ]
+    },
+    "255": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "256": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.get_total_claims",
+      "op": "callsub get_total_claims",
+      "defined_out": [
+        "to_encode%4#0"
+      ],
+      "stack_out": [
+        "to_encode%4#0"
+      ]
+    },
+    "259": {
+      "op": "itob",
+      "defined_out": [
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%3#0"
+      ]
+    },
+    "260": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%3#0",
+        "0x151f7c75"
+      ]
+    },
+    "261": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "val_as_bytes%3#0"
+      ]
+    },
+    "262": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%33#0"
+      ],
+      "stack_out": [
+        "tmp%33#0"
+      ]
+    },
+    "263": {
+      "op": "log",
+      "stack_out": []
+    },
+    "264": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "265": {
+      "op": "return",
+      "stack_out": []
+    },
+    "266": {
+      "block": "main_get_total_submissions_route@8",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%24#0"
+      ],
+      "stack_out": [
+        "tmp%24#0"
+      ]
+    },
+    "268": {
+      "op": "!",
+      "defined_out": [
+        "tmp%25#0"
+      ],
+      "stack_out": [
+        "tmp%25#0"
+      ]
+    },
+    "269": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "270": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%26#0"
+      ],
+      "stack_out": [
+        "tmp%26#0"
+      ]
+    },
+    "272": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "273": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.get_total_submissions",
+      "op": "callsub get_total_submissions",
+      "defined_out": [
+        "to_encode%3#0"
+      ],
+      "stack_out": [
+        "to_encode%3#0"
+      ]
+    },
+    "276": {
+      "op": "itob",
+      "defined_out": [
+        "val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%2#0"
+      ]
+    },
+    "277": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%2#0",
+        "0x151f7c75"
+      ]
+    },
+    "278": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "val_as_bytes%2#0"
+      ]
+    },
+    "279": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%28#0"
+      ],
+      "stack_out": [
+        "tmp%28#0"
+      ]
+    },
+    "280": {
+      "op": "log",
+      "stack_out": []
+    },
+    "281": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "282": {
+      "op": "return",
+      "stack_out": []
+    },
+    "283": {
+      "block": "main_get_text_hash_route@7",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%17#0"
+      ]
+    },
+    "285": {
+      "op": "!",
+      "defined_out": [
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "tmp%18#0"
+      ]
+    },
+    "286": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "287": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%19#0"
+      ],
+      "stack_out": [
+        "tmp%19#0"
+      ]
+    },
+    "289": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "290": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%21#0"
+      ],
+      "stack_out": [
+        "tmp%21#0"
+      ]
+    },
+    "293": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "tmp%22#0"
+      ],
+      "stack_out": [
+        "tmp%22#0"
+      ]
+    },
+    "296": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.get_text_hash",
+      "op": "callsub get_text_hash",
+      "defined_out": [
+        "to_encode%2#0"
+      ],
+      "stack_out": [
+        "to_encode%2#0"
+      ]
+    },
+    "299": {
+      "op": "dup",
+      "defined_out": [
+        "to_encode%2#0",
+        "to_encode%2#0 (copy)"
+      ],
+      "stack_out": [
+        "to_encode%2#0",
+        "to_encode%2#0 (copy)"
+      ]
+    },
+    "300": {
+      "op": "len",
+      "defined_out": [
+        "length%0#0",
+        "to_encode%2#0"
+      ],
+      "stack_out": [
+        "to_encode%2#0",
+        "length%0#0"
+      ]
+    },
+    "301": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%0#0",
+        "to_encode%2#0"
+      ],
+      "stack_out": [
+        "to_encode%2#0",
+        "as_bytes%0#0"
+      ]
+    },
+    "302": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "length_uint16%0#0",
+        "to_encode%2#0"
+      ],
+      "stack_out": [
+        "to_encode%2#0",
+        "length_uint16%0#0"
+      ]
+    },
+    "305": {
+      "op": "swap",
+      "stack_out": [
+        "length_uint16%0#0",
+        "to_encode%2#0"
+      ]
+    },
+    "306": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0"
+      ]
+    },
+    "307": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "encoded_value%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "308": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "encoded_value%0#0"
+      ]
+    },
+    "309": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%23#0"
+      ],
+      "stack_out": [
+        "tmp%23#0"
+      ]
+    },
+    "310": {
+      "op": "log",
+      "stack_out": []
+    },
+    "311": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "312": {
+      "op": "return",
+      "stack_out": []
+    },
+    "313": {
+      "block": "main_extract_claims_count_route@6",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "tmp%10#0"
+      ]
+    },
+    "315": {
+      "op": "!",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "316": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "317": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%12#0"
+      ]
+    },
+    "319": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "320": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "tmp%14#0"
+      ]
+    },
+    "323": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "tmp%15#0"
+      ]
+    },
+    "326": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.extract_claims_count",
+      "op": "callsub extract_claims_count",
+      "defined_out": [
+        "to_encode%1#0"
+      ],
+      "stack_out": [
+        "to_encode%1#0"
+      ]
+    },
+    "329": {
+      "op": "itob",
+      "defined_out": [
+        "val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%1#0"
+      ]
+    },
+    "330": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%1#0",
+        "0x151f7c75"
+      ]
+    },
+    "331": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "val_as_bytes%1#0"
+      ]
+    },
+    "332": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "tmp%16#0"
+      ]
+    },
+    "333": {
+      "op": "log",
+      "stack_out": []
+    },
+    "334": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "335": {
+      "op": "return",
+      "stack_out": []
+    },
+    "336": {
+      "block": "main_submit_text_for_analysis_route@5",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "338": {
+      "op": "!",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "339": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "340": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%5#0"
+      ]
+    },
+    "342": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "343": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "346": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0"
+      ]
+    },
+    "349": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.submit_text_for_analysis",
+      "op": "callsub submit_text_for_analysis",
+      "defined_out": [
+        "to_encode%0#0"
+      ],
+      "stack_out": [
+        "to_encode%0#0"
+      ]
+    },
+    "352": {
+      "op": "itob",
+      "defined_out": [
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%0#0"
+      ]
+    },
+    "353": {
+      "op": "bytec_0 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "354": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "val_as_bytes%0#0"
+      ]
+    },
+    "355": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0"
+      ]
+    },
+    "356": {
+      "op": "log",
+      "stack_out": []
+    },
+    "357": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "358": {
+      "op": "return",
+      "stack_out": []
+    },
+    "359": {
+      "block": "main_bare_routing@13",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%51#0"
+      ],
+      "stack_out": [
+        "tmp%51#0"
+      ]
+    },
+    "361": {
+      "op": "bnz main_after_if_else@15",
+      "stack_out": []
+    },
+    "364": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%52#0"
+      ],
+      "stack_out": [
+        "tmp%52#0"
+      ]
+    },
+    "366": {
+      "op": "!",
+      "defined_out": [
+        "tmp%53#0"
+      ],
+      "stack_out": [
+        "tmp%53#0"
+      ]
+    },
+    "367": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": []
+    },
+    "368": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "369": {
+      "op": "return",
+      "stack_out": []
+    },
+    "370": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.submit_text_for_analysis",
+      "params": {
+        "text#0": "bytes"
+      },
+      "block": "submit_text_for_analysis",
+      "stack_in": [],
+      "op": "proto 1 1"
+    },
+    "373": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "374": {
+      "op": "bytec_1 // \"total_submissions\"",
+      "defined_out": [
+        "\"total_submissions\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_submissions\""
+      ]
+    },
+    "375": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "376": {
+      "error": "check self.total_submissions exists",
+      "op": "assert // check self.total_submissions exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "377": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "1"
+      ]
+    },
+    "378": {
+      "op": "+",
+      "defined_out": [
+        "materialized_values%0#0"
+      ],
+      "stack_out": [
+        "materialized_values%0#0"
+      ]
+    },
+    "379": {
+      "op": "bytec_1 // \"total_submissions\"",
+      "stack_out": [
+        "materialized_values%0#0",
+        "\"total_submissions\""
+      ]
+    },
+    "380": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"total_submissions\"",
+        "materialized_values%0#0",
+        "materialized_values%0#0 (copy)"
+      ],
+      "stack_out": [
+        "materialized_values%0#0",
+        "\"total_submissions\"",
+        "materialized_values%0#0 (copy)"
+      ]
+    },
+    "382": {
+      "op": "app_global_put",
+      "stack_out": [
+        "materialized_values%0#0"
+      ]
+    },
+    "383": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "384": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.extract_claims_count",
+      "params": {
+        "text#0": "bytes"
+      },
+      "block": "extract_claims_count",
+      "stack_in": [],
+      "op": "proto 1 1"
+    },
+    "387": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "period_count#9"
+      ]
+    },
+    "389": {
+      "op": "intc_1 // 0"
+    },
+    "390": {
+      "op": "dup",
+      "defined_out": [
+        "i#0",
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ]
+    },
+    "391": {
+      "block": "extract_claims_count_while_top@1",
+      "stack_in": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ],
+      "op": "frame_dig 2",
+      "defined_out": [
+        "i#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "i#0"
+      ]
+    },
+    "393": {
+      "op": "pushint 100 // 100",
+      "defined_out": [
+        "100",
+        "i#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "i#0",
+        "100"
+      ]
+    },
+    "395": {
+      "op": "<",
+      "defined_out": [
+        "i#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "tmp%0#0"
+      ]
+    },
+    "396": {
+      "op": "bz extract_claims_count_after_while@5",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ]
+    },
+    "399": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "i#0",
+        "text#0 (copy)"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "text#0 (copy)"
+      ]
+    },
+    "401": {
+      "op": "frame_dig 2",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "text#0 (copy)",
+        "i#0"
+      ]
+    },
+    "403": {
+      "op": "getbyte",
+      "defined_out": [
+        "current_byte#0",
+        "i#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "current_byte#0"
+      ]
+    },
+    "404": {
+      "op": "pushint 46 // 46",
+      "defined_out": [
+        "46",
+        "current_byte#0",
+        "i#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "current_byte#0",
+        "46"
+      ]
+    },
+    "406": {
+      "op": "==",
+      "defined_out": [
+        "i#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "tmp%1#0"
+      ]
+    },
+    "407": {
+      "op": "frame_dig 1",
+      "defined_out": [
+        "i#0",
+        "period_count#9",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "tmp%1#0",
+        "period_count#9"
+      ]
+    },
+    "409": {
+      "op": "frame_bury 0",
+      "defined_out": [
+        "i#0",
+        "period_count#9",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "tmp%1#0"
+      ]
+    },
+    "411": {
+      "op": "bz extract_claims_count_after_if_else@4",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ]
+    },
+    "414": {
+      "op": "frame_dig 1",
+      "defined_out": [
+        "i#0",
+        "period_count#0",
+        "period_count#9"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0"
+      ]
+    },
+    "416": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "i#0",
+        "period_count#0",
+        "period_count#9"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0",
+        "1"
+      ]
+    },
+    "417": {
+      "op": "+",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#9"
+      ]
+    },
+    "418": {
+      "op": "frame_bury 0",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ]
+    },
+    "420": {
+      "block": "extract_claims_count_after_if_else@4",
+      "stack_in": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ],
+      "op": "frame_dig 0",
+      "defined_out": [
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0"
+      ]
+    },
+    "422": {
+      "op": "frame_bury 1",
+      "defined_out": [
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ]
+    },
+    "424": {
+      "op": "frame_dig 2",
+      "defined_out": [
+        "i#0",
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "i#0"
+      ]
+    },
+    "426": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "i#0",
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "i#0",
+        "1"
+      ]
+    },
+    "427": {
+      "op": "+",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "i#0"
+      ]
+    },
+    "428": {
+      "op": "frame_bury 2",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ]
+    },
+    "430": {
+      "op": "b extract_claims_count_while_top@1"
+    },
+    "433": {
+      "block": "extract_claims_count_after_while@5",
+      "stack_in": [
+        "period_count#9",
+        "period_count#0",
+        "i#0"
+      ],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "0"
+      ]
+    },
+    "434": {
+      "op": "bytec_2 // \"total_claims_extracted\"",
+      "defined_out": [
+        "\"total_claims_extracted\"",
+        "0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "0",
+        "\"total_claims_extracted\""
+      ]
+    },
+    "435": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "436": {
+      "error": "check self.total_claims_extracted exists",
+      "op": "assert // check self.total_claims_extracted exists",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "437": {
+      "op": "frame_dig 1",
+      "defined_out": [
+        "maybe_value%0#0",
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "maybe_value%0#0",
+        "period_count#0"
+      ]
+    },
+    "439": {
+      "op": "dup",
+      "defined_out": [
+        "maybe_value%0#0",
+        "period_count#0",
+        "period_count#0 (copy)"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "maybe_value%0#0",
+        "period_count#0 (copy)",
+        "period_count#0 (copy)"
+      ]
+    },
+    "440": {
+      "op": "cover 2",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0",
+        "maybe_value%0#0",
+        "period_count#0 (copy)"
+      ]
+    },
+    "442": {
+      "op": "+",
+      "defined_out": [
+        "materialized_values%0#0",
+        "period_count#0"
+      ],
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0",
+        "materialized_values%0#0"
+      ]
+    },
+    "443": {
+      "op": "bytec_2 // \"total_claims_extracted\"",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0",
+        "materialized_values%0#0",
+        "\"total_claims_extracted\""
+      ]
+    },
+    "444": {
+      "op": "swap",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0",
+        "\"total_claims_extracted\"",
+        "materialized_values%0#0"
+      ]
+    },
+    "445": {
+      "op": "app_global_put",
+      "stack_out": [
+        "period_count#9",
+        "period_count#0",
+        "i#0",
+        "period_count#0"
+      ]
+    },
+    "446": {
+      "op": "frame_bury 0"
+    },
+    "448": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "449": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.get_text_hash",
+      "params": {
+        "text#0": "bytes"
+      },
+      "block": "get_text_hash",
+      "stack_in": [],
+      "op": "proto 1 1"
+    },
+    "452": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "text#0 (copy)"
+      ],
+      "stack_out": [
+        "text#0 (copy)"
+      ]
+    },
+    "454": {
+      "op": "sha256",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "455": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "456": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.get_total_submissions",
+      "params": {},
+      "block": "get_total_submissions",
+      "stack_in": [],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "457": {
+      "op": "bytec_1 // \"total_submissions\"",
+      "defined_out": [
+        "\"total_submissions\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_submissions\""
+      ]
+    },
+    "458": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "459": {
+      "error": "check self.total_submissions exists",
+      "op": "assert // check self.total_submissions exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "460": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "461": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.get_total_claims",
+      "params": {},
+      "block": "get_total_claims",
+      "stack_in": [],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "462": {
+      "op": "bytec_2 // \"total_claims_extracted\"",
+      "defined_out": [
+        "\"total_claims_extracted\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_claims_extracted\""
+      ]
+    },
+    "463": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "464": {
+      "error": "check self.total_claims_extracted exists",
+      "op": "assert // check self.total_claims_extracted exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "465": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "466": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.process_step1_complete",
+      "params": {
+        "text#0": "bytes"
+      },
+      "block": "process_step1_complete",
+      "stack_in": [],
+      "op": "proto 1 1"
+    },
+    "469": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "text#0 (copy)"
+      ],
+      "stack_out": [
+        "text#0 (copy)"
+      ]
+    },
+    "471": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.submit_text_for_analysis",
+      "op": "callsub submit_text_for_analysis",
+      "defined_out": [
+        "submission_id#0"
+      ],
+      "stack_out": [
+        "submission_id#0"
+      ]
+    },
+    "474": {
+      "op": "pop",
+      "stack_out": []
+    },
+    "475": {
+      "op": "frame_dig -1",
+      "stack_out": [
+        "text#0 (copy)"
+      ]
+    },
+    "477": {
+      "callsub": "smart_contracts.fact_checker.contract.FactChecker.extract_claims_count",
+      "op": "callsub extract_claims_count",
+      "defined_out": [
+        "claims_count#0"
+      ],
+      "stack_out": [
+        "claims_count#0"
+      ]
+    },
+    "480": {
+      "op": "pop",
+      "stack_out": []
+    },
+    "481": {
+      "op": "pushbytes \"Step 1 complete - claims extracted\"",
+      "defined_out": [
+        "\"Step 1 complete - claims extracted\""
+      ],
+      "stack_out": [
+        "\"Step 1 complete - claims extracted\""
+      ]
+    },
+    "517": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "518": {
+      "subroutine": "smart_contracts.fact_checker.contract.FactChecker.reset_all_stats",
+      "params": {},
+      "block": "reset_all_stats",
+      "stack_in": [],
+      "op": "bytec_1 // \"total_submissions\"",
+      "defined_out": [
+        "\"total_submissions\""
+      ],
+      "stack_out": [
+        "\"total_submissions\""
+      ]
+    },
+    "519": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "\"total_submissions\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"total_submissions\"",
+        "0"
+      ]
+    },
+    "520": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "521": {
+      "op": "bytec_2 // \"total_claims_extracted\"",
+      "defined_out": [
+        "\"total_claims_extracted\""
+      ],
+      "stack_out": [
+        "\"total_claims_extracted\""
+      ]
+    },
+    "522": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "\"total_claims_extracted\"",
+        "0"
+      ]
+    },
+    "523": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "524": {
+      "op": "pushbytes \"All stats reset successfully\"",
+      "defined_out": [
+        "\"All stats reset successfully\""
+      ],
+      "stack_out": [
+        "\"All stats reset successfully\""
+      ]
+    },
+    "554": {
+      "retsub": true,
+      "op": "retsub"
+    }
+  }
+}

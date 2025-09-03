@@ -1,0 +1,386 @@
+#pragma version 10
+#pragma typetrack false
+
+// smart_contracts.fact_checker.contract.FactChecker.__algopy_entrypoint_with_init() -> uint64:
+main:
+    intcblock 1 0
+    bytecblock 0x151f7c75 "total_submissions" "total_claims_extracted"
+    txn ApplicationID
+    bnz main_after_if_else@2
+    // smart_contracts/fact_checker/contract.py:8
+    // self.total_submissions = GlobalState(UInt64(0))
+    bytec_1 // "total_submissions"
+    intc_1 // 0
+    app_global_put
+    // smart_contracts/fact_checker/contract.py:9
+    // self.total_claims_extracted = GlobalState(UInt64(0))
+    bytec_2 // "total_claims_extracted"
+    intc_1 // 0
+    app_global_put
+
+main_after_if_else@2:
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    txn NumAppArgs
+    bz main_bare_routing@13
+    pushbytess 0x8acbd863 0x2ce9d214 0x08d66c32 0xfb17858f 0x4378620b 0xc7a3936c 0x2c311cce 0x2eeebbb9 // method "submit_text_for_analysis(string)uint64", method "extract_claims_count(string)uint64", method "get_text_hash(string)byte[]", method "get_total_submissions()uint64", method "get_total_claims()uint64", method "process_step1_complete(string)string", method "reset_all_stats()string", method "get_contract_info()string"
+    txna ApplicationArgs 0
+    match main_submit_text_for_analysis_route@5 main_extract_claims_count_route@6 main_get_text_hash_route@7 main_get_total_submissions_route@8 main_get_total_claims_route@9 main_process_step1_complete_route@10 main_reset_all_stats_route@11 main_get_contract_info_route@12
+
+main_after_if_else@15:
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    intc_1 // 0
+    return
+
+main_get_contract_info_route@12:
+    // smart_contracts/fact_checker/contract.py:64
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    pushbytes 0x151f7c75002b46616374436865636b65722076312e30202d205374657020313a20436c61696d2045787472616374696f6e
+    log
+    intc_0 // 1
+    return
+
+main_reset_all_stats_route@11:
+    // smart_contracts/fact_checker/contract.py:57
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    callsub reset_all_stats
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_process_step1_complete_route@10:
+    // smart_contracts/fact_checker/contract.py:50
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    txna ApplicationArgs 1
+    extract 2 0
+    // smart_contracts/fact_checker/contract.py:50
+    // @abimethod()
+    callsub process_step1_complete
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_get_total_claims_route@9:
+    // smart_contracts/fact_checker/contract.py:45
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    callsub get_total_claims
+    itob
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_get_total_submissions_route@8:
+    // smart_contracts/fact_checker/contract.py:40
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    callsub get_total_submissions
+    itob
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_get_text_hash_route@7:
+    // smart_contracts/fact_checker/contract.py:35
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    txna ApplicationArgs 1
+    extract 2 0
+    // smart_contracts/fact_checker/contract.py:35
+    // @abimethod()
+    callsub get_text_hash
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_extract_claims_count_route@6:
+    // smart_contracts/fact_checker/contract.py:17
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    txna ApplicationArgs 1
+    extract 2 0
+    // smart_contracts/fact_checker/contract.py:17
+    // @abimethod()
+    callsub extract_claims_count
+    itob
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_submit_text_for_analysis_route@5:
+    // smart_contracts/fact_checker/contract.py:11
+    // @abimethod()
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    txna ApplicationArgs 1
+    extract 2 0
+    // smart_contracts/fact_checker/contract.py:11
+    // @abimethod()
+    callsub submit_text_for_analysis
+    itob
+    bytec_0 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_0 // 1
+    return
+
+main_bare_routing@13:
+    // smart_contracts/fact_checker/contract.py:5
+    // class FactChecker(ARC4Contract):
+    txn OnCompletion
+    bnz main_after_if_else@15
+    txn ApplicationID
+    !
+    assert // can only call when creating
+    intc_0 // 1
+    return
+
+
+// smart_contracts.fact_checker.contract.FactChecker.submit_text_for_analysis(text: bytes) -> uint64:
+submit_text_for_analysis:
+    // smart_contracts/fact_checker/contract.py:11-12
+    // @abimethod()
+    // def submit_text_for_analysis(self, text: String) -> UInt64:
+    proto 1 1
+    // smart_contracts/fact_checker/contract.py:14
+    // self.total_submissions.value += 1
+    intc_1 // 0
+    bytec_1 // "total_submissions"
+    app_global_get_ex
+    assert // check self.total_submissions exists
+    intc_0 // 1
+    +
+    bytec_1 // "total_submissions"
+    dig 1
+    app_global_put
+    // smart_contracts/fact_checker/contract.py:15
+    // return self.total_submissions.value
+    retsub
+
+
+// smart_contracts.fact_checker.contract.FactChecker.extract_claims_count(text: bytes) -> uint64:
+extract_claims_count:
+    // smart_contracts/fact_checker/contract.py:17-18
+    // @abimethod()
+    // def extract_claims_count(self, text: String) -> UInt64:
+    proto 1 1
+    pushbytes ""
+    // smart_contracts/fact_checker/contract.py:21
+    // period_count = UInt64(0)
+    intc_1 // 0
+    // smart_contracts/fact_checker/contract.py:23-24
+    // # Simple loop with fixed limit for demo
+    // i = UInt64(0)
+    dup
+
+extract_claims_count_while_top@1:
+    // smart_contracts/fact_checker/contract.py:25
+    // while i < UInt64(100):  # Process first 100 bytes max
+    frame_dig 2
+    pushint 100 // 100
+    <
+    bz extract_claims_count_after_while@5
+    // smart_contracts/fact_checker/contract.py:26
+    // current_byte = op.getbyte(text_bytes, i)
+    frame_dig -1
+    frame_dig 2
+    getbyte
+    // smart_contracts/fact_checker/contract.py:27
+    // if current_byte == 46:  # ASCII for '.'
+    pushint 46 // 46
+    ==
+    frame_dig 1
+    frame_bury 0
+    bz extract_claims_count_after_if_else@4
+    // smart_contracts/fact_checker/contract.py:28
+    // period_count += 1
+    frame_dig 1
+    intc_0 // 1
+    +
+    frame_bury 0
+
+extract_claims_count_after_if_else@4:
+    frame_dig 0
+    frame_bury 1
+    // smart_contracts/fact_checker/contract.py:29
+    // i += 1
+    frame_dig 2
+    intc_0 // 1
+    +
+    frame_bury 2
+    b extract_claims_count_while_top@1
+
+extract_claims_count_after_while@5:
+    // smart_contracts/fact_checker/contract.py:31-32
+    // # Update global counter
+    // self.total_claims_extracted.value += period_count
+    intc_1 // 0
+    bytec_2 // "total_claims_extracted"
+    app_global_get_ex
+    assert // check self.total_claims_extracted exists
+    frame_dig 1
+    dup
+    cover 2
+    +
+    bytec_2 // "total_claims_extracted"
+    swap
+    app_global_put
+    // smart_contracts/fact_checker/contract.py:33
+    // return period_count
+    frame_bury 0
+    retsub
+
+
+// smart_contracts.fact_checker.contract.FactChecker.get_text_hash(text: bytes) -> bytes:
+get_text_hash:
+    // smart_contracts/fact_checker/contract.py:35-36
+    // @abimethod()
+    // def get_text_hash(self, text: String) -> Bytes:
+    proto 1 1
+    // smart_contracts/fact_checker/contract.py:38
+    // return op.sha256(text.bytes)
+    frame_dig -1
+    sha256
+    retsub
+
+
+// smart_contracts.fact_checker.contract.FactChecker.get_total_submissions() -> uint64:
+get_total_submissions:
+    // smart_contracts/fact_checker/contract.py:43
+    // return self.total_submissions.value
+    intc_1 // 0
+    bytec_1 // "total_submissions"
+    app_global_get_ex
+    assert // check self.total_submissions exists
+    retsub
+
+
+// smart_contracts.fact_checker.contract.FactChecker.get_total_claims() -> uint64:
+get_total_claims:
+    // smart_contracts/fact_checker/contract.py:48
+    // return self.total_claims_extracted.value
+    intc_1 // 0
+    bytec_2 // "total_claims_extracted"
+    app_global_get_ex
+    assert // check self.total_claims_extracted exists
+    retsub
+
+
+// smart_contracts.fact_checker.contract.FactChecker.process_step1_complete(text: bytes) -> bytes:
+process_step1_complete:
+    // smart_contracts/fact_checker/contract.py:50-51
+    // @abimethod()
+    // def process_step1_complete(self, text: String) -> String:
+    proto 1 1
+    // smart_contracts/fact_checker/contract.py:53
+    // submission_id = self.submit_text_for_analysis(text)
+    frame_dig -1
+    callsub submit_text_for_analysis
+    pop
+    // smart_contracts/fact_checker/contract.py:54
+    // claims_count = self.extract_claims_count(text)
+    frame_dig -1
+    callsub extract_claims_count
+    pop
+    // smart_contracts/fact_checker/contract.py:55
+    // return String("Step 1 complete - claims extracted")
+    pushbytes "Step 1 complete - claims extracted"
+    retsub
+
+
+// smart_contracts.fact_checker.contract.FactChecker.reset_all_stats() -> bytes:
+reset_all_stats:
+    // smart_contracts/fact_checker/contract.py:60
+    // self.total_submissions.value = UInt64(0)
+    bytec_1 // "total_submissions"
+    intc_1 // 0
+    app_global_put
+    // smart_contracts/fact_checker/contract.py:61
+    // self.total_claims_extracted.value = UInt64(0)
+    bytec_2 // "total_claims_extracted"
+    intc_1 // 0
+    app_global_put
+    // smart_contracts/fact_checker/contract.py:62
+    // return String("All stats reset successfully")
+    pushbytes "All stats reset successfully"
+    retsub

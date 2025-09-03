@@ -1,0 +1,5 @@
+Deployer Address: HP2TAVDYW7QKDDPTQ62POW2OLXVP5D7TUGEPE7VOAZ3X3W6DSEMXCB3JWA
+Private Key: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7aie8zrakLWKjqNAqbw1zZTIVdx3iQ6Y6wEihi1naKQ==
+Network: LocalNet
+Endpoint: http://localhost:4001
+Token: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
